@@ -78,6 +78,7 @@ The cluster is a linux computer, which has a standard hierarchy of folders. Each
 - `/group/fps/software`: this directory contains the exectuable programs that we will use. This directory only contains software that isn't installed on a system-wide basis.
 - `/group/fps/data`: this directory contains all the data that we will be using.
 - `/group/fps/scripts`: this directory contains the scripts we will use to run our anaylses. This directory should be backed up with git and should be on Github.
+- `/group/fps/resources`: this directory contains useful files like adapter sequences.
 
 #### Scripts
 
