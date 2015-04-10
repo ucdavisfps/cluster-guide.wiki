@@ -5,7 +5,7 @@ Because we have access to the cluster, we can run multiple jobs at once. In orde
 
     for i in "${samples[@]}"
     do
-        sbatch -p bigmemh idba_assemble.sh $i adapters.fasta
+        sbatch -p bigmemm idba_assemble.sh $i adapters.fasta
     done
 
-This script will submit multiple assembly jobs at once.
+This script can be saved in your home directory (probably in a directory called `scripts`). This script will submit multiple assembly jobs at once.
