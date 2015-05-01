@@ -73,23 +73,23 @@ On Mac or Linux, you can log in using the ssh command in the terminal:
 Never *ever* use spaces in your filenames. Linux uses spaces to delimit arguments in many programs and will break if there is a space in a filename. In order to avoid this, please use the _ (underscore) character instead of spaces.
 
 ### Directory structure
-The cluster is a linux computer, which has a standard hierarchy of folders. Each user gets a home directory, located at `/home/<username>`. We also have a group directory, located at `/group/fps` which everyone has access to. Because we want everyone to be able to access the data files and run analyses on them, we will store all data and results in `/group/fps`. However, because everyone will have access to these files, you have to be very careful when removing or modifying files because other people may be using them. Please check with other members of the lab before removing/modifying files.
+The cluster is a linux computer, which has a standard hierarchy of folders. Each user gets a home directory, located at `/home/<username>`. We also have a group directory, located at `/group/mahergrp` which everyone has access to. Because we want everyone to be able to access the data files and run analyses on them, we will store all data and results in `/group/mahergrp`. However, because everyone will have access to these files, you have to be very careful when removing or modifying files because other people may be using them. Please check with other members of the lab before removing/modifying files.
 
-- `/group/fps/software`: this directory contains the exectuable programs that we will use. This directory only contains software that isn't installed on a system-wide basis.
-- `/group/fps/data`: this directory contains all the data that we will be using.
-- `/group/fps/scripts`: this directory contains the scripts we will use to run our anaylses. This directory should be backed up with git and should be on Github.
-- `/group/fps/resources`: this directory contains useful files like adapter sequences.
+- `/group/mahergrp/software`: this directory contains the exectuable programs that we will use. This directory only contains software that isn't installed on a system-wide basis.
+- `/group/mahergrp/data`: this directory contains all the data that we will be using.
+- `/group/mahergrp/scripts`: this directory contains the scripts we will use to run our anaylses. This directory should be backed up with git and should be on Github.
+- `/group/mahergrp/resources`: this directory contains useful files like adapter sequences.
 
 #### Scripts
 
-Here is a list of the scripts that are in the `/group/fps/scripts` folder:
+Here is a list of the scripts that are in the `/group/mahergrp/scripts` folder:
 
 - `idba_assemble.sh <file.fastq.gz>`: this script submits a job that uses IDBA_UD to assemble sequences
 - `blast.sh <contigs.fa>` : this script submits a job that runs blast on a list of contigs.
 
 
 ### Removing temporary files
-Assembly creates a lot of temporary files that we do not need after the assembly is run. Please remove the temporary files after the assembly has finished to save disk space.
+Assembly creates a lot of temporary files that we do not need after the assembly is run. Please remove the temporary files after the assembly has finished to save disk space. For IDBA_UD assemblies, there is a script called `clean_idba.sh` to do this.
 
 
 
@@ -99,7 +99,7 @@ Assembly creates a lot of temporary files that we do not need after the assembly
 Run this script to set up your environment and install the necessary software.
 
 - install R packages
-- add `/group/fps/software` to path
+- add `/group/mahergrp/software` to path
 
 
 ## Running analyses
