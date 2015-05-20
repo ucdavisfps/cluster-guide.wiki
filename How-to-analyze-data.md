@@ -39,7 +39,7 @@ analysis.sh:
     set -u
     DATA_PREFIX="/group/mahergrp/data/grape/"
     ADAPTERS="/group/mahergrp/resources/total_nucleic_acid_adapters.fasta"
-    for sample in "${DATA_PREFIX}*.fastq.gz"; do
+    for sample in ${DATA_PREFIX}*.fastq.gz; do
         sbatch -p bigmemm do_pipeline.sh $sample $ADAPTERS
     done
 
