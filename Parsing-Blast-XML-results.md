@@ -1,11 +1,10 @@
-In order to parse blast results, we will use the blast xml parser here: https://github.com/pjotrp/blastxmlparser
+In order to parse blast results there is a script called `parse_blast_xml.py`. This script takes two arguments:
 
-    gem install --user-install bio-blastxmlparser
+1. the blast xml file
+2. the contigs that generated the blast file.
 
-Then, in order to make it available, we need to add it to the path. Add this to your ~/.bashrc file:
+The result of this script is a 5 column file with the following information:
 
-    if which ruby >/dev/null && which gem >/dev/null; then
-        PATH="$(ruby -rubygems -e 'puts Gem.user_dir')/bin:$PATH"
-    fi
+    [contig name]    [blast result]    [e-value]    [length]    [contig sequence]
 
-More info here: http://guides.rubygems.org/faqs/#user-install
+The file does not have a header. There is another script called `strict_summary.py` which further condenses the information with a very strict e-value cutoff (10E-20) and limits the hits to 3 per contig. 
