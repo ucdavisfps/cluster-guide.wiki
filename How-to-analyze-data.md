@@ -36,6 +36,7 @@ First open the file editor:
 analysis.sh:
     
     #!/bin/bash
+    set -u
     DATA_PREFIX="/group/mahergrp/data/grape/"
     ADAPTERS="/group/mahergrp/resources/total_nucleic_acid_adapters.fasta"
     for sample in "${DATA_PREFIX}*.fastq.gz"; do
