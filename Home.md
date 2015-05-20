@@ -4,6 +4,8 @@ by Arun Durvasula with help from the [Ross-Ibarra lab](https://github.com/RILAB/
 
 Welcome to the FPS cluster usage guide! Please read this document fully before working on the cluster.
 
+If you are analyzing data, please see this page for a walkthrough: https://github.com/ucdavisfps/cluster-guide/wiki/How-to-analyze-data
+
 ## Setting up an account
 In order to set up an account on the cluster, you will need to 1) be able to use SSH on your computer and 2) register an account with your KERBEROS username here: https://wiki.cse.ucdavis.edu/cgi-bin/index2.pl
 
